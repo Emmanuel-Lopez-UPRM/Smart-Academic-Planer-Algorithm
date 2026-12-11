@@ -2,7 +2,7 @@
 
 Proyecto final de COMP4017 — Análisis de Algoritmos (Otoño 2026).
 
-**Integrantes:** _[nombre(s) aquí]_
+**Integrantes:** _Emmanuel Lopez Bonet_
 
 El programa selecciona exactamente una sección de cada curso sin conflictos de
 horario, enumerando **todas** las soluciones válidas mediante backtracking
