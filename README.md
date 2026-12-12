@@ -175,3 +175,18 @@ PRUEBAS DE CONFLICTO
 | 3 | Intervalos consecutivos (09:00–10:00 / 10:00–11:00) | Sin conflicto | Sin conflicto ✅ |
 | 4 | Días distintos, misma hora | Sin conflicto | Sin conflicto ✅ |
 | 5 | Solapamiento parcial (09:00–10:00 / 09:30–10:30) | Conflicto | Conflicto ✅ |
+
+### Verificación independiente (caso 1)
+
+`verificar.cpp` comprueba que las 52 soluciones no tienen conflictos (minuto a
+minuto), que tienen una sección por curso y que no se repiten, y compara el
+total con un conteo por fuerza bruta de las 243 combinaciones:
+
+```bash
+g++ -std=c++17 verificar.cpp definion.cpp -o verificar
+./verificar smart_scheduler_ejemplo.csv
+```
+
+```
+soluciones=52 distintas=52 errores=0 fuerza_bruta=52
+```
